@@ -103,6 +103,8 @@ known-first-party = ["app"]  # Your package name
 
 [tool.uv]
 constraint-dependencies = [
+    # FastAPI 0.165.1 passes positional arguments removed by OpenTelemetry 1.46.
+    "opentelemetry-api<1.46",
     "requests>=2.33.0",
 ]
 
