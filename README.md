@@ -8,7 +8,7 @@ A production-ready REST API for managing projects, tasks, and teams. Built with 
 EC2.
 
 **[Live API](http://16.170.169.48:8000)** —
-**[Swagger UI](http://16.170.169.48:8000/docs)** —
+**[Swagger UI](https://13.48.15.159/docs)** —
 **[ReDoc](http://16.170.169.48:8000/redoc)**
 
 ---
