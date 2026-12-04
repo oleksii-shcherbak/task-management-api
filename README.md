@@ -9,7 +9,7 @@ EC2.
 
 **[Live API](http://16.170.169.48:8000)** —
 **[Swagger UI](https://13.48.15.159/docs)** —
-**[ReDoc](http://16.170.169.48:8000/redoc)**
+**[ReDoc](http://13.48.15.159/redoc)**
 
 ---
 
